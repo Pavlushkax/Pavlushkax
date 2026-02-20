@@ -13,6 +13,7 @@
 
 * **Methodologies:** Hands-on Penetration Testing, Vulnerability Assessment.
 * **Offensive Tools:** `nmap` | `burpsuite` | `sqlmap` | `ffuf`.
+* **Cert:** Hackviser Platform.
 * **Cert ID:** HV-CAPT-4HBOTOAF.
 * **Experience:** Setting up Kali Linux environments (NetHunter) on mobile for security testing.
 
@@ -31,14 +32,6 @@
 * **Hardware E-Commerce:** Full-stack hardware store management system (PHP, MySQL, HTML/CSS).
 * **Order Management:** QR menu and C# desktop application for real-time order tracking.
 * **Industrial Automation:** Voice-controlled Arduino projects using Python integration.
-
----
-
-### 📈 GitHub Stats
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=Pavlushkax&show_icons=true&theme=tokyonight" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavlushkax&layout=compact&theme=tokyonight" height="170" />
-</p>
 
 ---
 
