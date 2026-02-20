@@ -21,7 +21,6 @@
 ### 📡 Networking & Infrastructure
 * **Focus:** Network Administration and Security.
 * **Active Role:** Managing university digital infrastructure and optimizing network security.
-* **Laboratory:** Working with Arduino-based hardware and voice-controlled systems.
 
 ---
 
