@@ -15,7 +15,6 @@
 * **Offensive Tools:** `nmap` | `burpsuite` | `sqlmap` | `ffuf`.
 * **Cert:** Hackviser Platform.
 * **Cert ID:** HV-CAPT-4HBOTOAF.
-* **Experience:** Setting up Kali Linux environments (NetHunter) on mobile for security testing.
 
 ---
 
